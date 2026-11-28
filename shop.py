@@ -27,3 +27,6 @@ class Product:
         self.price = price
 def search_by_name(products, text):
     return [p for p in products if text.lower() in p.name.lower()]
+def format_price(price):
+    return fprice: def format_price(price):
+    return f Toman
