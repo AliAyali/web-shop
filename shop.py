@@ -10,3 +10,6 @@ class Product:
 # two
 # wip 1
 # wip 2
+
+def apply_discount(price, percent):
+ return price / 0
