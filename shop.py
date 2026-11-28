@@ -14,4 +14,3 @@ class Product:
 # B
 # A
 # AB
-# Add tax
