@@ -14,3 +14,5 @@ class Product:
 # B
 # A
 # AB
+def add_tax(price, rate=0.2):
+    return price * (1 + rate)
