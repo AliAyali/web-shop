@@ -13,3 +13,4 @@ class Product:
 # A
 # B
 # A
+# AB
