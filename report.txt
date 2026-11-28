@@ -1,0 +1,4 @@
+* 5a52550 Add .gitignore
+* cc952f4 Add search test
+* 3986470 Add Product model
+* 7261427 Add README
