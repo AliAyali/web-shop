@@ -12,4 +12,8 @@
 چون ممکن است شامل رمز عبور و اطلاعات محرمانه باشد.
 
 ب) تفاوت `git diff` و `git diff --staged`:
-اولی تغییرات ثبت‌نشده در Staging و دومی تغییرات آماده‌شده برای Commit را نمایش می‌دهد.
+اولی تغییرات ثبت‌نشده در Staging و دومی تغییرات آماده‌شده برای Commit را نمایش می‌دهد.On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   .gitignore
+
