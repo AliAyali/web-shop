@@ -19,3 +19,4 @@ def add_tax(price, rate=0.2):
 def apply_coupon(price):
     return price - 5
 # unfinished change
+return price - 5
