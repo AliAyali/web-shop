@@ -30,3 +30,5 @@ def search_by_name(products, text):
 def format_price(price):
     return fprice: def format_price(price):
     return f Toman
+def list_names(products):
+    return [p.name for p in products]
